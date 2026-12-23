@@ -1,30 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
     <title>Swell Time</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <h1>Swell Time</h1>
-        <h2>Learn to surf with the pro's</h2>
+      <p class="eyebrow">Beginner surf school</p>
+      <h1>Swell Time</h1>
+      <h2>Learn to surf with the pro's</h2>
+      <nav aria-label="Page">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#book">Book a lesson</a>
+      </nav>
+      <div class="wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path
+            d="M0,64 C240,120 480,8 720,48 C960,88 1200,24 1440,64 L1440,120 L0,120 Z"
+          ></path>
+        </svg>
+      </div>
     </header>
     <main>
-        <section>
-            <h3>About Us</h3>
-            <p>We are a team of professional surfers dedicated to teaching beginners the fundamentals of surfing.</p>
-        </section>
-        <section id="services">
-            <h3>Our Services</h3>
-            <ul>
-                <li>Surfing Lessons</li>
-                <li>Equipment Rental</li>
-                <li>Surf Camps</li>
-            </ul>
-        </section>
+      <section class="card" id="about">
+        <h3>About Us</h3>
+        <p>
+          We are a team of professional surfers dedicated to teaching beginners
+          the fundamentals of surfing.
+        </p>
+        <p class="note">
+          Swell Time is a surf school which offers lessons for beginners. Every
+          session starts on the sand, then moves into the white water once you
+          can stand, paddle, and fall safely.
+        </p>
+      </section>
+      <section class="card" id="services">
+        <h3>Our Services</h3>
+        <ul class="service-grid">
+          <li>
+            <span class="service-mark" aria-hidden="true">01</span>
+            <strong>Surfing Lessons</strong>
+            <span>Small groups, a board that fits you, and a coach in the water.</span>
+          </li>
+          <li>
+            <span class="service-mark" aria-hidden="true">02</span>
+            <strong>Equipment Rental</strong>
+            <span>Soft-top boards and wetsuits, checked before every hire.</span>
+          </li>
+          <li>
+            <span class="service-mark" aria-hidden="true">03</span>
+            <strong>Surf Camps</strong>
+            <span>A few days of morning sessions, video notes, and beach time.</span>
+          </li>
+        </ul>
+      </section>
+      <section class="card book" id="book">
+        <h3>Book a lesson</h3>
+        <p class="note">Tell us when you want to paddle out. We will hold a spot on the sand.</p>
+        <form id="booking-form">
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Service
+            <select name="service" required>
+              <option value="Surfing Lessons">Surfing Lessons</option>
+              <option value="Equipment Rental">Equipment Rental</option>
+              <option value="Surf Camps">Surf Camps</option>
+            </select>
+          </label>
+          <label>
+            Preferred day
+            <input name="day" type="date" required />
+          </label>
+          <button type="submit">Hold my spot</button>
+        </form>
+        <p id="booking-status" class="status" role="status" hidden></p>
+      </section>
     </main>
-    
-</body>
+    <footer>
+      <p>Swell Time · Lessons for beginners</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
