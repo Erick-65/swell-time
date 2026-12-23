@@ -126,3 +126,7 @@ main {
 .note {
   margin-top: 12px !important;
   color: rgba(244, 252, 254, 0.86);}
+
+a {
+    color: inherit;
+}
